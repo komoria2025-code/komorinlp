@@ -7,7 +7,7 @@ name = "komorinlp"
 version = "0.1.0"
 description = "NLP tools for Comorian (shiKomori): shiNgazidja tokenizer, stop words and augment stripping, by Komor-IA"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT AND CC-BY-NC-4.0"          # code : MIT ; données (src/komorinlp/data) : CC BY-NC 4.0
 license-files = ["LICENSE", "LICENSE-DATA.md"]
 authors = [
