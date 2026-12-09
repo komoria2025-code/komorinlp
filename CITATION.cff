@@ -5,8 +5,8 @@ version: 0.1.0
 date-released: "2026-12-09"          # À METTRE À JOUR : date réelle de publication
 authors:
   - name: "Komor-IA"
-  - family-names: "Mohamed"
-    given-names: "Soilahoudine"
+  - family-names: "Soilahoudine"
+    given-names: "Mohamed"
 license: MIT AND CC-BY-NC-4.0
 repository-code: "https://github.com/komoria2025-code/komorinlp"   # À CONFIRMER
 url: "https://komor-ia.com"
