@@ -1,0 +1,19 @@
+# Publie sur PyPI quand une « release » est créée sur GitHub (Trusted Publishing :
+# aucun jeton ni mot de passe à stocker). Voir GUIDE_PUBLICATION.md, étape 6.
+name: publier
+on:
+  release:
+    types: [published]
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ".[test]" build && pytest -q && python -m build
+      - uses: pypa/gh-action-pypi-publish@release/v1
