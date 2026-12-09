@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use komorinlp in your work, please cite it as below. / Merci de citer komorinlp ainsi."
 title: "komorinlp: NLP tools for Comorian (shiKomori)"
 version: 0.1.0
+doi: 10.5281/zenodo.24992074s
 date-released: "2026-12-09"          # À METTRE À JOUR : date réelle de publication
 authors:
   - name: "Komor-IA"

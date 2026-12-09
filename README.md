@@ -1,4 +1,5 @@
 # komorinlp
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24992073.svg)](https://doi.org/10.5281/zenodo.24992073)
 
 **NLP tools for Comorian (shiKomori)**, by [Komor-IA](https://komor-ia.com).
 First variety covered: **shiNgazidja** (Grande Comore, ISO 639-3 `zdj`).
