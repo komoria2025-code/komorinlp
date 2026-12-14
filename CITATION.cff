@@ -1,14 +1,25 @@
 cff-version: 1.2.0
 message: "If you use komorinlp in your work, please cite it as below. / Merci de citer komorinlp ainsi."
 title: "komorinlp: NLP tools for Comorian (shiKomori)"
-version: 0.1.0
-doi: 10.5281/zenodo.24992074s
-date-released: "2026-12-09"         
+version: 0.1.1
+doi: 10.5281/zenodo.24992073
+date-released: "2026-12-14"
 authors:
   - name: "Komor-IA"
+    website: "https://komor-ia.com"
   - family-names: "Soilahoudine"
     given-names: "Mohamed"
-license: MIT AND CC-BY-NC-4.0
-repository-code: "https://github.com/komoria2025-code/komorinlp"  
+    orcid: "https://orcid.org/0009-0002-3303-3979"
+license:
+  - MIT
+  - CC-BY-NC-4.0
+repository-code: "https://github.com/komoria2025-code/komorinlp"
 url: "https://komor-ia.com"
-keywords: [nlp, comorian, shikomori, shingazidja, zdj, tokenizer, stopwords]
+keywords:
+  - nlp
+  - comorian
+  - shikomori
+  - shingazidja
+  - zdj
+  - tokenizer
+  - stopwords

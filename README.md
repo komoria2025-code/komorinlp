@@ -1,4 +1,5 @@
 # komorinlp
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24992073.svg)](https://doi.org/10.5281/zenodo.24992073)
 
 **NLP tools for Comorian (shiKomori)**, by [Komor-IA](https://komor-ia.com).
@@ -9,7 +10,7 @@ First variety covered: **shiNgazidja** (Grande Comore, ISO 639-3 `zdj`).
 pip install komorinlp
 ```
 
-No dependencies. Python 3.9+.
+No dependencies. Python 3.10+.
 
 ## Quick start
 
@@ -57,7 +58,23 @@ The tokenizer version is available as `kn.TOKENIZER_VERSION`: record it with you
   [Komor-IA French–shiKomori corpus](https://huggingface.co/datasets/Komor-IA/French-ShiKomori-Parallel-Dataset).
   Non-commercial use, with credit to Komor-IA. For commercial use, contact Komor-IA.
 
-Please cite komorinlp if you use it (see `CITATION.cff`).
+## Citation
+
+If you use komorinlp in your work, please cite it:
+
+```bibtex
+@software{soilahoudine_komorinlp_2026,
+  author    = {Soilahoudine, Mohamed and {Komor-IA}},
+  title     = {komorinlp: NLP tools for Comorian (shiKomori)},
+  year      = {2026},
+  version   = {0.1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24992074},
+  url       = {https://doi.org/10.5281/zenodo.24992074}
+}
+```
+
+To cite all versions, use the concept DOI: [10.5281/zenodo.24992073](https://doi.org/10.5281/zenodo.24992073).
 
 ---
 
@@ -73,3 +90,5 @@ La liste shingazidja est **provisoire** : elle est en cours de validation par un
 projet. Pour signaler une erreur ou proposer un mot, ouvrez une *issue* sur GitHub.
 
 Licence : code sous MIT, données sous CC BY-NC 4.0 (usage non commercial, en citant Komor-IA).
+
+Pour citer komorinlp, voir la section *Citation* ci-dessus.

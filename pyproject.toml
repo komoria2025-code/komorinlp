@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "komorinlp"
-version = "0.1.0"
+version = "0.1.1"
 description = "NLP tools for Comorian (shiKomori): shiNgazidja tokenizer, stop words and augment stripping, by Komor-IA"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -12,7 +12,7 @@ license = "MIT AND CC-BY-NC-4.0"          # code : MIT ; données (src/komorinlp
 license-files = ["LICENSE", "LICENSE-DATA.md"]
 authors = [
   { name = "Komor-IA" },
-  { name = "Soilahoudine Mohamed" },
+  { name = "Mohamed Soilahoudine" },
 ]
 keywords = ["nlp", "comorian", "shikomori", "shingazidja", "zdj", "tokenizer", "tokenization",
             "stopwords", "bantu", "low-resource", "african languages", "tal"]
@@ -33,9 +33,10 @@ test = ["pytest"]
 
 [project.urls]
 Homepage = "https://komor-ia.com"
-Source = "https://github.com/komoria2025-code/komorinlp"            # À CONFIRMER : nom exact du compte GitHub
+Source = "https://github.com/komoria2025-code/komorinlp"
 Issues = "https://github.com/komoria2025-code/komorinlp/issues"
 Dataset = "https://huggingface.co/datasets/Komor-IA/French-ShiKomori-Parallel-Dataset"
+DOI = "https://doi.org/10.5281/zenodo.24992073"
 
 [tool.setuptools.packages.find]
 where = ["src"]

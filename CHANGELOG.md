@@ -1,6 +1,13 @@
 # Changelog
 
-## 0.1.0 (non publiée)
+## 0.1.1 (2026-12-14)
+
+- README : section « Citation » (BibTeX, DOI Zenodo) et badge DOI ; « Python 3.10+ » corrigé.
+- Métadonnées : nom d'auteur « Mohamed Soilahoudine », lien DOI, `CITATION.cff` complété (DOI, ORCID).
+- Aucun changement de code ni de données : le tokeniseur reste zdj-1.6 et donne les mêmes résultats
+  que la 0.1.0.
+
+## 0.1.0 (2026-12-09)
 
 Première version, générée depuis l'atelier interne `motsvides` 0.5.1 (`tools/exporter_komorinlp.py`).
 
