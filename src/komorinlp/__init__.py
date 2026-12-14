@@ -25,7 +25,7 @@ from .augment import has_augment, strip_augment
 from .stopwords import is_stopword, remove_stopwords
 from .tokenizer import TOKENIZER_VERSION, tokenize, words
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "tokenizer", "stopwords", "augment",
     "tokenize", "words", "TOKENIZER_VERSION",
